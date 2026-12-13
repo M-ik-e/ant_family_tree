@@ -1,0 +1,64 @@
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-antonovrod
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+
+      - name: Build the site
+        working-directory: website
+        run: npm run build
+
+      - name: Upload the built site
+        env:
+          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_USER: ${{ secrets.SSH_USER }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "${SSH_HOST}" || -z "${SSH_USER}" || -z "${SSH_PRIVATE_KEY}" ]]; then
+            echo "Set repository secrets SSH_HOST, SSH_USER, and SSH_PRIVATE_KEY."
+            exit 1
+          fi
+          test -f website/dist/index.html
+          test -f website/dist/script.js
+          test -f website/dist/style.css
+          tar -C website/dist -czf /tmp/antonovrod.tar.gz .
+          install -m 700 -d ~/.ssh
+          key_file="$HOME/.ssh/deploy_key"
+          printf '%s' "$SSH_PRIVATE_KEY" | tr -d '\r' | sed 's/\\n/\n/g' > "$key_file"
+          printf '\n' >> "$key_file"
+          chmod 600 "$key_file"
+          if ! ssh-keygen -y -f "$key_file" >/dev/null; then
+            echo "SSH_PRIVATE_KEY is not a readable private key."
+            echo "Paste the whole key file into the secret, including the BEGIN and END lines."
+            exit 1
+          fi
+          ssh_opts=(
+            -i "$key_file"
+            -o IdentitiesOnly=yes
+            -o BatchMode=yes
+            -o ConnectTimeout=15
+            -o ConnectionAttempts=1
+            -o ServerAliveInterval=5
+            -o ServerAliveCountMax=2
+          )
+          timeout 20 ssh-keyscan -H "$SSH_HOST" >> ~/.ssh/known_hosts
+          scp "${ssh_opts[@]}" /tmp/antonovrod.tar.gz "$SSH_USER@$SSH_HOST:/tmp/antonovrod.tar.gz"
+          ssh "${ssh_opts[@]}" "$SSH_USER@$SSH_HOST" "bash -s" < scripts/deploy-remote.sh
