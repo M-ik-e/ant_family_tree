@@ -1,0 +1,35 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: linear-gradient(135deg, #2c3e50, #4ca1af);
+  background-size: cover;
+}
+h1 {
+  text-align: center;
+  font-size: 3rem;
+  color: #fff;
+  text-shadow: 2px 2px 4px #000;
+  margin-top: 1rem;
+}
+#tree-container {
+  display: flex;
+  justify-content: center;
+  margin: 2rem;
+  height: 600px;
+}
+.tooltip {
+  position: absolute;
+  background: #fff;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+  pointer-events: none;
+  font-size: 0.9rem;
+}
+/* Mobile‑first responsive tweaks */
+@media (max-width: 600px) {
+  h1 {font-size: 2rem;}
+  #tree-container {margin: 1rem;}
+  svg {width: 100% !important; height: auto;}
+}
