@@ -35,14 +35,13 @@ const nikifor = person({
 
 const annaTikhonovna = person({
   id: "anna-t",
-  surname: "Анна",
-  initials: "Т.",
-  fullName: "Анна Тихоновна",
+  surname: "Селезнёва",
+  initials: "А. Т.",
+  fullName: "Селезнёва Анна Тихоновна",
   role: "Жена Ивана Никифоровича Селезнёва",
   facts: [
     "род. 1735, с. Семион. В источнике названа старинной жительницей села.",
-    "Жена Селезнёва Ивана Никифоровича.",
-    "Фамилия в источнике не указана."
+    "Жена Селезнёва Ивана Никифоровича. Фамилия мужа."
   ]
 });
 
@@ -56,7 +55,7 @@ const ivanNikiforovich = person({
   father: nikifor,
   facts: [
     "род. 1734, с. Семион.",
-    "Жена — Анна Тихоновна (род. 1735).",
+    "Жена — Селезнёва Анна Тихоновна (род. 1735).",
     "Другие дети: Киприан (1758), Фёдор (1760), Прокофий (1762), Фотий (1764–1832), Елена (1772), Анна (1777).",
     "Отец — Никифор Савельевич. Мать в источнике не названа."
   ]
@@ -64,14 +63,13 @@ const ivanNikiforovich = person({
 
 const nastasya = person({
   id: "nastasya",
-  surname: "Настасья",
+  surname: "Селезнёва",
   initials: "",
-  fullName: "Настасья",
+  fullName: "Селезнёва Настасья",
   role: "Жена Ефрема Ивановича Селезнёва",
   facts: [
     "род. 1776.",
-    "Жена Селезнёва Ефрема Ивановича.",
-    "Фамилия и отчество в источнике не указаны."
+    "Жена Селезнёва Ефрема Ивановича. Фамилия мужа. Отчество в источнике не указано."
   ]
 });
 
@@ -86,22 +84,21 @@ const efrem = person({
   mother: annaTikhonovna,
   facts: [
     "1770 — 1825, с. Семион.",
-    "Жена — Настасья (род. 1776).",
+    "Жена — Селезнёва Настасья (род. 1776).",
     "Другие дети: Зиновий (1798, отдан в рекруты в 1819 г.), Зот (1808).",
-    "Отец — Селезнёв Иван Никифорович. Мать — Анна Тихоновна."
+    "Отец — Селезнёв Иван Никифорович. Мать — Селезнёва Анна Тихоновна."
   ]
 });
 
 const mariaProkofyevna = person({
   id: "maria-p",
-  surname: "Мария",
-  initials: "П.",
-  fullName: "Мария Прокофьевна",
+  surname: "Селезнёва",
+  initials: "М. П.",
+  fullName: "Селезнёва Мария Прокофьевна",
   role: "Жена Никифора Ефремовича Селезнёва",
   facts: [
     "род. 1804.",
-    "Жена Селезнёва Никифора Ефремовича.",
-    "Фамилия в источнике не указана."
+    "Жена Селезнёва Никифора Ефремовича. Фамилия мужа."
   ]
 });
 
@@ -116,9 +113,9 @@ const nikiforEfremovich = person({
   mother: nastasya,
   facts: [
     "род. 1800, с. Семион.",
-    "Жена — Мария Прокофьевна (род. 1804).",
+    "Жена — Селезнёва Мария Прокофьевна (род. 1804).",
     "Другие дети: Трофим (1827–1899), Ефросинья (1831), Матрёна (1833), Степан (1839), Александра (1843).",
-    "Отец — Селезнёв Ефрем Иванович. Мать — Настасья."
+    "Отец — Селезнёв Ефрем Иванович. Мать — Селезнёва Настасья."
   ]
 });
 
@@ -388,6 +385,9 @@ const ivanFilkov = person({
     "род. 07.11.1897, с. Семион Рязанской губ. — ум. 1978, с. Семион.",
     "Дед Ивана Валентиновича по матери.",
     "С 1931 г. член и заместитель председателя сельхозартели «Степан Разин». Участник Великой Отечественной войны, в РККА в 1942–1944 гг.",
+    "Историческая справка. К началу войны ему было почти 44 года. Три дочери — Вера, Ольга и Зинаида — остались в селе и работали в колхозе: кормили фронт, посылали картошку, хлеб, овощи и фрукты. Зинаиде Ивановне было 8 лет. Среди дочерей — Ольга, прабабушка Ванина Даниила Андреевича.",
+    "Награждён медалью «За отвагу» за личный подвиг. В апреле проложил связь по дну реки Одер под обстрелом: части стояли по разным берегам, и без связи нельзя было наступать одновременно. Связь заработала, наступление пошло с двух сторон и продолжилось до Берлина.",
+    "Был ранен и лежал в госпитале. Спустя месяц вернулся в строй и дошёл до Берлина. По семейному рассказу война для него закончилась в Берлине; в архивной карточке указаны 1942–1944 гг.",
     "Жена — Филькова (Селезнёва) Елизавета Михайловна.",
     "Отец — Фильков Леонтий Родионович. Мать — Евдокия Павловна."
   ]
@@ -403,8 +403,8 @@ const ivanAntonovich = person({
   facts: [
     "1885 — 1958, д. Меленки Солнечногорской вол. Клинского уезда Московской губ.",
     "Дед Ивана Валентиновича по отцу. Крестьянин, православного вероисповедания.",
-    "Жена — Евдокия Семёновна (род. 1883, д. Меленки).",
-    "Дети: Екатерина Ивановна (род. 21.11.1908, д. Меленки; крещена 22.11.1908 в Успенской церкви с. Обухово; ЦГАМО, ф. 24535, оп. 1, д. 84, л. 176 об., 177), Сергей Иванович (1914–1977) и Валентин Иванович (род. 26.11.1925).",
+    "Жена — Антонова Евдокия Семёновна (род. 1883, д. Меленки).",
+    "Дети: Екатерина Ивановна (род. 21.11.1908, д. Меленки; крещена 22.11.1908 в Успенской церкви с. Обухово; ЦГАМО, ф. 24535, оп. 1, д. 84, л. 176 об., 177), Сергей Иванович (1914–1977) и Валентин Иванович (26.11.1925 — 2005).",
     "Екатерина в первом браке — жена Василия Васильевича Иванова (похоронен в 1934 г. в Москве на Донском либо Даниловском кладбище), во втором — жена Сергея Румянцева.",
     "Дочь Екатерины и Василия — Марченко (Иванова, Аверкина) Элионора Васильевна (01.01.1932 — 10.03.2026), двоюродная сестра Ивана Валентиновича. Первый муж Аверкин, брак расторгнут, вернула девичью фамилию. Второй муж — Марченко Валентин Петрович (1932–1993, похоронен в Москве на Кузьминском кладбище, брак расторгнут). Похоронена в семейной ограде с дедом Иваном Антоновичем и дядей Сергеем Ивановичем.",
     "Дочь Элионоры — Марченко Наталия Валентиновна (род. 04.12.1958), троюродная сестра Марии и Михаила Антоновых. Единокровный брат Наталии — Марченко Пётр Валентинович (1965 г.р.), сын Валентина Петровича от второго брака с Ольгой Ефимовной.",
@@ -415,14 +415,14 @@ const ivanAntonovich = person({
 
 const evdokiaSemyonovna = person({
   id: "evdokia-s",
-  surname: "Евдокия",
-  initials: "С.",
-  fullName: "Евдокия Семёновна",
+  surname: "Антонова",
+  initials: "Е. С.",
+  fullName: "Антонова Евдокия Семёновна",
   role: "Бабушка по отцовской линии",
   facts: [
     "род. 1883, д. Меленки.",
     "Бабушка Ивана Валентиновича по отцу, законная жена Ивана Антоновича.",
-    "Фамилия в источнике не указана."
+    "Девичья фамилия не указана."
   ]
 });
 
@@ -439,7 +439,8 @@ const olga = person({
     "06.11.1928, с. Семион Рязанской обл. — 17.09.2021, г. Москва.",
     "Мать Ивана Валентиновича. В замужестве Антонова.",
     "Отец — Фильков Иван Леонтьевич. Мать — Филькова (Селезнёва) Елизавета Михайловна.",
-    "Родные сёстры: Филькова Вера Ивановна (род. 09.11.1927; училась в Незнановской средней школе в 1943–1944 гг., выбыла из села в 1945 г.) и Филькова Зинаида Ивановна (род. 11.09.1932, выбыла в 1950 г.)."
+    "Родные сёстры: Филькова Вера Ивановна (род. 09.11.1927; училась в Незнановской средней школе в 1943–1944 гг., выбыла из села в 1945 г.) и Филькова Зинаида Ивановна (род. 11.09.1932, выбыла в 1950 г.).",
+    "Дочь — Ванина (Антонова) Татьяна Ивановна, сестра Ивана Валентиновича. Через неё Ольга — прабабушка Ванина Даниила Андреевича."
   ]
 });
 
@@ -453,11 +454,12 @@ const valentin = person({
   father: ivanAntonovich,
   mother: evdokiaSemyonovna,
   facts: [
-    "род. 26.11.1925, д. Меленки Солнечногорской вол. Клинского уезда Московской губ.",
+    "26.11.1925, д. Меленки Солнечногорской вол. Клинского уезда Московской губ. — 2005. День, месяц и место смерти не указаны.",
     "Запись о рождении № 383 от 27.11.1925. Архивный отдел г.о. Солнечногорск, ф. 132, оп. 1, д. 303, л. 382.",
     "Отец Ивана Валентиновича.",
-    "Отец — Антонов Иван Антонович (1885–1958). Мать — Евдокия Семёновна (род. 1883).",
-    "Старшая сестра — Антонова Екатерина Ивановна (род. 21.11.1908). Старший брат — Антонов Сергей Иванович (1914–1977). Их семьи описаны в карточке деда."
+    "Отец — Антонов Иван Антонович (1885–1958). Мать — Антонова Евдокия Семёновна (род. 1883).",
+    "Старшая сестра — Антонова Екатерина Ивановна (род. 21.11.1908). Старший брат — Антонов Сергей Иванович (1914–1977). Их семьи описаны в карточке деда.",
+    "Дочь — Ванина (Антонова) Татьяна Ивановна, сестра Ивана Валентиновича."
   ]
 });
 
@@ -472,7 +474,8 @@ const ivan = person({
   mother: olga,
   facts: [
     "род. 14.12.1953, г. Москва. Книга посвящена ему ко дню рождения 14 декабря.",
-    "Отец — Антонов Валентин Иванович (род. 26.11.1925, д. Меленки). Мать — Антонова (Филькова) Ольга Ивановна (06.11.1928, с. Семион — 17.09.2021, г. Москва).",
+    "Отец — Антонов Валентин Иванович (26.11.1925, д. Меленки — 2005). Мать — Антонова (Филькова) Ольга Ивановна (06.11.1928, с. Семион — 17.09.2021, г. Москва).",
+    "Сестра — Ванина (Антонова) Татьяна Ивановна.",
     "Первый брак — Антонова (Анисимова) Марина Александровна (род. 01.06.1957, г. Пермь). Дочь — Антонова Мария Ивановна (род. 14.10.1978, г. Москва).",
     "Второй брак — Антонова (Дмитриева) Тамара Александровна (род. 03.09.1958). Сын — Антонов Михаил Иванович (род. 21.12.1987, г. Москва), единокровный брат Марии.",
     "Супруг Марии — Волгин Михаил Сергеевич (род. 03.06.1984, г. Саратов).",
@@ -596,6 +599,101 @@ const miraP = person({
   ]
 });
 
+const tatyanaV = person({
+  id: "tatyana-v",
+  surname: "Ванина",
+  initials: "Т. И.",
+  fullName: "Ванина (Антонова) Татьяна Ивановна",
+  line: "antonov",
+  role: "Сестра Ивана Валентиновича",
+  father: valentin,
+  mother: olga,
+  facts: [
+    "Сестра Антонова Ивана Валентиновича.",
+    "Отец — Антонов Валентин Иванович (26.11.1925 — 2005). Мать — Антонова (Филькова) Ольга Ивановна.",
+    "В замужестве Ванина. Имя мужа не названо.",
+    "Сыновья: Ванин Андрей и Ванин Александр.",
+    "Годы и место рождения не указаны."
+  ]
+});
+
+const andreyV = person({
+  id: "andrey-v",
+  surname: "Ванин",
+  initials: "А.",
+  fullName: "Ванин Андрей",
+  line: "antonov",
+  role: "Сын Татьяны Ивановны",
+  mother: tatyanaV,
+  facts: [
+    "Сын Ваниной (Антоновой) Татьяны Ивановны.",
+    "Жена — Ванина Екатерина.",
+    "Сын — Ванин Даниил Андреевич (род. 21.05.2009).",
+    "Отчество, годы и место рождения не указаны."
+  ]
+});
+
+const ekaterinaVan = person({
+  id: "ekaterina-van",
+  surname: "Ванина",
+  initials: "Е.",
+  fullName: "Ванина Екатерина",
+  line: "other",
+  blood: false,
+  role: "Жена Ванина Андрея",
+  facts: [
+    "Жена Ванина Андрея.",
+    "Сын — Ванин Даниил Андреевич (род. 21.05.2009).",
+    "Отчество, девичья фамилия, годы и место рождения не указаны."
+  ]
+});
+
+const daniilV = person({
+  id: "daniil-v",
+  surname: "Ванин",
+  initials: "Д. А.",
+  fullName: "Ванин Даниил Андреевич",
+  line: "antonov",
+  role: "Сын Ванина Андрея",
+  father: andreyV,
+  mother: ekaterinaVan,
+  facts: [
+    "род. 21.05.2009.",
+    "Сын Ванина Андрея и Ваниной Екатерины.",
+    "Прабабушка — Антонова (Филькова) Ольга Ивановна. Прапрадед — Фильков Иван Леонтьевич.",
+    "Место рождения не указано."
+  ]
+});
+
+const alexanderV = person({
+  id: "alexander-v",
+  surname: "Ванин",
+  initials: "А.",
+  fullName: "Ванин Александр",
+  line: "antonov",
+  role: "Сын Татьяны Ивановны",
+  mother: tatyanaV,
+  facts: [
+    "Сын Ваниной (Антоновой) Татьяны Ивановны.",
+    "Жена — Ванина Юля.",
+    "Отчество, годы и место рождения не указаны. Дети не названы."
+  ]
+});
+
+const yuliaV = person({
+  id: "yulia-v",
+  surname: "Ванина",
+  initials: "Ю.",
+  fullName: "Ванина Юля",
+  line: "other",
+  blood: false,
+  role: "Жена Ванина Александра",
+  facts: [
+    "Жена Ванина Александра.",
+    "Отчество, девичья фамилия, годы и место рождения не указаны."
+  ]
+});
+
 const ROMAN = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"];
 const UNSAID_PLACE = "место не указано";
 const UNSAID_YEARS = "годы не указаны";
@@ -643,9 +741,15 @@ const FACE = {
   elizaveta: face("Филькова (Селезнёва)", "Елизавета Михайловна", "1905", "1989", "с. Семион"),
   "ivan-f": face("Фильков", "Иван Леонтьевич", "1897", "1978", "с. Семион"),
   "ivan-a": face("Антонов", "Иван Антонович", "1885", "1958", "д. Меленки"),
-  "evdokia-s": face("Евдокия Семёновна", "", "1883", "", "д. Меленки"),
+  "evdokia-s": face("Антонова", "Евдокия Семёновна", "1883", "", "д. Меленки"),
   olga: face("Антонова (Филькова)", "Ольга Ивановна", "1928", "2021", "с. Семион"),
-  valentin: face("Антонов", "Валентин Иванович", "1925", "", "д. Меленки"),
+  valentin: face("Антонов", "Валентин Иванович", "1925", "2005", "д. Меленки"),
+  "tatyana-v": face("Ванина (Антонова)", "Татьяна Ивановна", "", "", ""),
+  "andrey-v": face("Ванин", "Андрей", "", "", ""),
+  "ekaterina-van": face("Ванина", "Екатерина", "", "", ""),
+  "alexander-v": face("Ванин", "Александр", "", "", ""),
+  "yulia-v": face("Ванина", "Юля", "", "", ""),
+  "daniil-v": face("Ванин", "Даниил Андреевич", "2009", "", ""),
   ivan: face("Антонов", "Иван Валентинович", "1953", "", "г. Москва"),
   marina: face("Антонова (Анисимова)", "Марина Александровна", "1957", "", "г. Пермь"),
   tamara: face("Антонова (Дмитриева)", "Тамара Александровна", "1958", "", ""),
@@ -769,7 +873,7 @@ function renderTree() {
     walk(p.father);
     walk(p.mother);
   })(ivan);
-  [marinaP, tamaraP, volginP, mariaP, mikhailP, tikhomirP, radaP, miraP].forEach((p) => {
+  [marinaP, tamaraP, volginP, mariaP, mikhailP, tikhomirP, radaP, miraP, tatyanaV, andreyV, ekaterinaVan, alexanderV, yuliaV, daniilV].forEach((p) => {
     if (!people.includes(p)) people.push(p);
   });
   bindFaces(people);
@@ -809,7 +913,13 @@ function renderTree() {
     place(volginP, ix0 - 520, iy0 - crownRow * 2),
     place(tikhomirP, ix0 - 118 - span, iy0 - crownRow * 3),
     place(radaP, ix0 - 118, iy0 - crownRow * 3),
-    place(miraP, ix0 - 118 + span, iy0 - crownRow * 3)
+    place(miraP, ix0 - 118 + span, iy0 - crownRow * 3),
+    place(tatyanaV, ix0 + 898, iy0),
+    place(ekaterinaVan, ix0 + 548, iy0 - crownRow * 2),
+    place(andreyV, ix0 + 778, iy0 - crownRow * 2),
+    place(alexanderV, ix0 + 1018, iy0 - crownRow * 2),
+    place(yuliaV, ix0 + 1268, iy0 - crownRow * 2),
+    place(daniilV, ix0 + 663, iy0 - crownRow * 3)
   ];
 
   function bounds() {
@@ -922,6 +1032,37 @@ function renderTree() {
     const child = byId[id];
     addShoot(mariaN.x, stemY, child.x, child.y + nodeH / 2, gold, 1.8, false, 1);
   });
+
+  const tatyanaN = byId["tatyana-v"];
+  const andreyN = byId["andrey-v"];
+  const ekaterinaN = byId["ekaterina-van"];
+  const alexanderN = byId["alexander-v"];
+  const yuliaN = byId["yulia-v"];
+  const daniilN = byId["daniil-v"];
+  const valentinN = root.descendants().find((d) => d.data.id === "valentin");
+  const olgaN = root.descendants().find((d) => d.data.id === "olga");
+  addShoot(valentinN.x, valentinN.y - nodeH / 2, tatyanaN.x, tatyanaN.y + nodeH / 2, gold, 1.8, false, 3);
+  addShoot(olgaN.x, olgaN.y - nodeH / 2, tatyanaN.x, tatyanaN.y + nodeH / 2, gold, 1.8, false, 3);
+  addShoot(tatyanaN.x - 24, tatyanaN.y - nodeH / 2, andreyN.x, andreyN.y + nodeH / 2, gold, 2, false, 2);
+  addShoot(tatyanaN.x + 24, tatyanaN.y - nodeH / 2, alexanderN.x, alexanderN.y + nodeH / 2, gold, 2, false, 2);
+  function marry(left, right) {
+    const x0 = left.x + nodeW / 2;
+    const x1 = right.x - nodeW / 2;
+    const y = left.y;
+    shoots.push({
+      d: `M${x0},${y} Q${(x0 + x1) / 2},${y - 16} ${x1},${y}`,
+      color: clay,
+      w: 1.5,
+      dash: true
+    });
+    genMarks.push({ x: (x0 + x1) / 2, y: y - 10, gen: 2 });
+  }
+  marry(ekaterinaN, andreyN);
+  marry(alexanderN, yuliaN);
+  const daniilStemX = (andreyN.x + ekaterinaN.x) / 2;
+  const daniilStemY = andreyN.y - nodeH / 2 - 28;
+  shoots.push({ d: `M${daniilStemX},${andreyN.y - nodeH / 2} L${daniilStemX},${daniilStemY}`, color: gold, w: 1.8 });
+  addShoot(daniilStemX, daniilStemY, daniilN.x, daniilN.y + nodeH / 2, gold, 1.8, false, 1);
   root.links().forEach((d) => {
     const geom = linkGeom(d);
     genMarks.push({ x: geom.x, y: geom.y, gen: d.target.depth + 3 });
@@ -958,7 +1099,7 @@ function renderTree() {
       .attr("stroke-width", branch.w)
       .attr("stroke-dasharray", branch.dash ? "4 4" : null);
   });
-  [leftJoint, rightJoint, { x: mariaN.x, y: stemY }].forEach((joint) => {
+  [leftJoint, rightJoint, { x: mariaN.x, y: stemY }, { x: daniilStemX, y: daniilStemY }].forEach((joint) => {
     crownDraw.append("circle")
       .attr("cx", joint.x)
       .attr("cy", joint.y)
@@ -1157,19 +1298,43 @@ function renderTree() {
 
   host.style.width = `${width}px`;
   host.style.height = `${height}px`;
-  scroller.scrollLeft = root.x - scroller.clientWidth / 2;
 
   function updatePan() {
-    frame.classList.toggle("can-pan", scroller.scrollWidth - scroller.clientWidth > 12);
+    const wide = scroller.scrollWidth - scroller.clientWidth > 12;
+    const tall = scroller.scrollHeight - scroller.clientHeight > 12;
+    frame.classList.toggle("can-pan", wide || tall);
   }
-  updatePan();
-  window.addEventListener("resize", updatePan);
 
-  function fitScale() {
+  function minScale() {
     const availW = Math.max(1, scroller.clientWidth);
-    const top = Math.max(0, host.getBoundingClientRect().top);
-    const availH = Math.max(160, window.innerHeight - top - 8);
+    const availH = Math.max(1, scroller.clientHeight);
     return Math.min(1, availW / width, availH / height);
+  }
+
+  function lockPoint(pointX, pointY, clientX, clientY) {
+    const view = scroller.getBoundingClientRect();
+    const originX = clientX - view.left;
+    const originY = clientY - view.top;
+    const hostW = host.offsetWidth;
+    const hostH = host.offsetHeight;
+    let scrollLeft = pointX - originX;
+    let scrollTop = pointY - originY;
+    let marginLeft = 0;
+    let marginTop = 0;
+    if (scrollLeft < 0) {
+      marginLeft = -scrollLeft;
+      scrollLeft = 0;
+    }
+    if (scrollTop < 0) {
+      marginTop = -scrollTop;
+      scrollTop = 0;
+    }
+    host.style.marginLeft = `${marginLeft}px`;
+    host.style.marginRight = `${Math.max(0, scroller.clientWidth - marginLeft - hostW)}px`;
+    host.style.marginTop = `${marginTop}px`;
+    host.style.marginBottom = `${Math.max(0, scroller.clientHeight - marginTop - hostH)}px`;
+    scroller.scrollLeft = scrollLeft;
+    scroller.scrollTop = scrollTop;
   }
 
   function applyScale(next, clientX, clientY) {
@@ -1177,28 +1342,26 @@ function renderTree() {
     const anchorX = (clientX - rectBefore.left) / scale;
     const anchorY = (clientY - rectBefore.top) / scale;
     const prev = scale;
-    scale = Math.min(2.6, Math.max(fitScale(), next));
+    scale = Math.min(2.6, Math.max(minScale(), next));
     if (Math.abs(scale - prev) < 0.001) return;
     host.style.width = `${width * scale}px`;
     host.style.height = `${height * scale}px`;
-    const rectAfter = host.getBoundingClientRect();
-    const shiftX = clientX - (rectAfter.left + anchorX * scale);
-    const shiftY = clientY - (rectAfter.top + anchorY * scale);
-    if (shiftX) scroller.scrollLeft -= shiftX;
-    if (shiftY) window.scrollBy(0, -shiftY);
+    lockPoint(anchorX * scale, anchorY * scale, clientX, clientY);
     updatePan();
   }
 
   function revealFitted() {
-    if (scale > fitScale() + 0.03) return;
-    if (host.offsetWidth <= scroller.clientWidth + 1) scroller.scrollLeft = 0;
-    const rect = host.getBoundingClientRect();
-    if (rect.top < 4 || rect.bottom > window.innerHeight - 4) {
-      const spare = window.innerHeight - rect.height;
-      const targetTop = spare > 16 ? Math.min(rect.top < 0 ? 8 : rect.top, spare / 2) : 4;
-      window.scrollBy(0, rect.top - targetTop);
-    }
+    if (scale > minScale() + 0.03) return;
+    const view = scroller.getBoundingClientRect();
+    lockPoint(host.offsetWidth / 2, host.offsetHeight / 2, view.left + scroller.clientWidth / 2, view.top + scroller.clientHeight / 2);
   }
+
+  requestAnimationFrame(() => {
+    scroller.scrollLeft = Math.max(0, root.x - scroller.clientWidth / 2);
+    scroller.scrollTop = Math.max(0, root.y - scroller.clientHeight * 0.46);
+    updatePan();
+  });
+  window.addEventListener("resize", updatePan);
 
   const fingers = new Map();
   let pinch = null;
@@ -1240,7 +1403,7 @@ function renderTree() {
       armBlock();
     } else if (fingers.size === 1) {
       const touch = event.changedTouches[0];
-      pan = { x: touch.clientX, y: touch.clientY, left: scroller.scrollLeft, top: window.scrollY, moved: false };
+      pan = { x: touch.clientX, y: touch.clientY, left: scroller.scrollLeft, top: scroller.scrollTop, moved: false };
     }
   }, { passive: false });
 
@@ -1261,7 +1424,7 @@ function renderTree() {
       armBlock();
       event.preventDefault();
       scroller.scrollLeft = pan.left - dx;
-      window.scrollTo(0, pan.top - dy);
+      scroller.scrollTop = pan.top - dy;
     }
   }, { passive: false });
 
@@ -1272,7 +1435,7 @@ function renderTree() {
       pinch = null;
       if (fingers.size === 1) {
         const touch = [...fingers.values()][0];
-        pan = { x: touch.x, y: touch.y, left: scroller.scrollLeft, top: window.scrollY, moved: true };
+        pan = { x: touch.x, y: touch.y, left: scroller.scrollLeft, top: scroller.scrollTop, moved: true };
       }
     }
     if (fingers.size === 0) {
@@ -1292,10 +1455,27 @@ function renderTree() {
   }, true);
 
   scroller.addEventListener("wheel", (event) => {
-    if (!event.ctrlKey) return;
     event.preventDefault();
-    applyScale(scale * Math.exp(-event.deltaY * 0.002), event.clientX, event.clientY);
+    const rect = scroller.getBoundingClientRect();
+    applyScale(
+      scale * Math.exp(-event.deltaY * 0.0016),
+      rect.left + scroller.clientWidth / 2,
+      rect.top + scroller.clientHeight / 2
+    );
   }, { passive: false });
+
+  function zoomBy(factor) {
+    const rect = scroller.getBoundingClientRect();
+    applyScale(scale * factor, rect.left + scroller.clientWidth / 2, rect.top + scroller.clientHeight / 2);
+  }
+  document.getElementById("zoom-in").addEventListener("click", (event) => {
+    event.stopPropagation();
+    zoomBy(1.28);
+  });
+  document.getElementById("zoom-out").addEventListener("click", (event) => {
+    event.stopPropagation();
+    zoomBy(1 / 1.28);
+  });
 
   frame.querySelector(".nudge-left").addEventListener("click", () => {
     scroller.scrollBy({ left: -Math.max(140, scroller.clientWidth * 0.55), behavior: "smooth" });
@@ -1307,22 +1487,31 @@ function renderTree() {
   let drag = null;
   scroller.addEventListener("pointerdown", (event) => {
     if (event.pointerType !== "mouse" || event.button !== 0) return;
-    if (event.target.closest(".node")) return;
     drag = {
       x: event.clientX,
       y: event.clientY,
       left: scroller.scrollLeft,
-      top: scroller.scrollTop
+      top: scroller.scrollTop,
+      moved: false,
+      id: event.pointerId
     };
-    scroller.classList.add("is-grabbing");
-    scroller.setPointerCapture(event.pointerId);
   });
   scroller.addEventListener("pointermove", (event) => {
-    if (!drag) return;
-    scroller.scrollLeft = drag.left - (event.clientX - drag.x);
-    scroller.scrollTop = drag.top - (event.clientY - drag.y);
+    if (!drag || event.pointerId !== drag.id) return;
+    const dx = event.clientX - drag.x;
+    const dy = event.clientY - drag.y;
+    if (!drag.moved && Math.hypot(dx, dy) < 6) return;
+    if (!drag.moved) {
+      drag.moved = true;
+      scroller.classList.add("is-grabbing");
+      scroller.setPointerCapture(event.pointerId);
+      armBlock();
+    }
+    scroller.scrollLeft = drag.left - dx;
+    scroller.scrollTop = drag.top - dy;
   });
   function endDrag() {
+    if (drag && drag.moved) armBlock();
     drag = null;
     scroller.classList.remove("is-grabbing");
   }

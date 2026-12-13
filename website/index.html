@@ -22,7 +22,7 @@
       <p class="dedication">Ивану Валентиновичу Антонову<br>ко дню рождения 14 декабря</p>
     </header>
 
-    <p class="hint">На карточке сразу имя, годы и место рождения. Остальное открывается по нажатию. На линиях — номера поколений: I у внуков, XII у Никифора Савельевича. Двумя пальцами дерево уменьшается до экрана.</p>
+    <p class="hint">На карточке сразу имя, годы и место рождения. Остальное открывается по нажатию. Кнопки «+» и «−» или колёсико мыши меняют масштаб. Дерево двигается мышью вверх, вниз, влево и вправо.</p>
 
     <ul class="legend">
       <li><i class="swatch antonov"></i>Антоновы</li>
@@ -37,6 +37,10 @@
         <div id="tree"></div>
       </div>
       <button class="nudge nudge-right" type="button" aria-label="Листать дерево вправо">›</button>
+      <div class="zoom-bar" role="group" aria-label="Масштаб дерева">
+        <button type="button" id="zoom-in" aria-label="Увеличить">+</button>
+        <button type="button" id="zoom-out" aria-label="Уменьшить">−</button>
+      </div>
     </div>
 
     <footer>
