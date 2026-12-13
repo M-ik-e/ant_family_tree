@@ -2,18 +2,50 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <title>РОДОСЛОВНАЯ КНИГА СЕМЬИ</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c241c">
+  <title>Родословная Антоновых — Фильковых — Селезнёвых</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <style>
-    body {font-family: Arial, sans-serif; margin: 0; background:url('ancient-trees.jpg') no-repeat center center fixed; background-size: cover;}
-    h1 {text-align:center; font-size:3rem; color:#fff; text-shadow: 2px 2px 4px #000; margin-top:1rem;}
-    #tree-container {display:flex; justify-content:center; margin:2rem;}
-    .tooltip {position:absolute; background:#fff; padding:8px; border:1px solid #ccc; border-radius:4px; box-shadow:2px 2px 6px rgba(0,0,0,0.2); pointer-events:none; font-size:0.9rem;}
-  </style>
 </head>
 <body>
-  <h1>РОДОСЛОВНАЯ КНИГА СЕМЬИ<br>АНТОНОВЫХ — ФИЛЬКОВЫХ — СЕЛЕЗНЁВЫХ</h1>
-  <div id="tree-container"></div>
+  <svg class="grove" id="grove" aria-hidden="true"></svg>
+  <div class="shade" aria-hidden="true"></div>
+
+  <main>
+    <header class="hero">
+      <p class="kicker">1691 — 2026</p>
+      <h1>Родословная</h1>
+      <p class="families">Антоновых — Фильковых — Селезнёвых</p>
+      <p class="dedication">Ивану Валентиновичу Антонову<br>ко дню рождения 14 декабря</p>
+    </header>
+
+    <p class="hint">На карточке сразу имя, годы и место рождения. Остальное открывается по нажатию. На линиях — номера поколений: I у внуков, XII у Никифора Савельевича. Двумя пальцами дерево уменьшается до экрана.</p>
+
+    <ul class="legend">
+      <li><i class="swatch antonov"></i>Антоновы</li>
+      <li><i class="swatch filkov"></i>Фильковы</li>
+      <li><i class="swatch seleznev"></i>Селезнёвы</li>
+      <li><i class="swatch other"></i>Другие фамилии</li>
+    </ul>
+
+    <div class="tree-frame" id="tree-frame">
+      <button class="nudge nudge-left" type="button" aria-label="Листать дерево влево">‹</button>
+      <div class="tree-scroll" id="tree-scroll" tabindex="0">
+        <div id="tree"></div>
+      </div>
+      <button class="nudge nudge-right" type="button" aria-label="Листать дерево вправо">›</button>
+    </div>
+
+    <footer>
+      <p>Архивы: ГАРО, ф. 627 и ф. Р-5722; ЦГАМО, ф. 24535, оп. 1, д. 84; архивный отдел г.о. Солнечногорск, ф. 132, оп. 1, д. 303. Двенадцать поколений, от Никифора Савельевича (1691) до внуков Ивана Валентиновича.</p>
+    </footer>
+  </main>
+
+  <div class="tooltip" id="tooltip" role="dialog" aria-modal="false" hidden></div>
+
   <script src="https://unpkg.com/d3@7"></script>
   <script src="script.js"></script>
 </body>
